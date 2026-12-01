@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f2">
+  <title>Mohammad Baby Shop | Your Baby's Little World</title>
+  <meta name="description" content="Mohammad Baby Shop — baby care, feeding, toys and essentials. Order easily on WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">ঢাকার ভিতরে ৳৬৫ · ঢাকার বাইরে ৳১১৫ · ৳১,৫০০+ অর্ডারে ফ্রি ডেলিভারি</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brandmark">M</span><span><b>Mohammad Baby Shop</b><small>Your Baby's Little World</small></span></a>
+    <div class="header-actions">
+      <a class="wa-link" href="https://wa.me/8801825185299" target="_blank" rel="noreferrer">WhatsApp</a>
+      <button class="cart-button" id="cartOpen">কার্ট <span id="cartCount">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LITTLE THINGS, BIG LOVE</span>
+        <h1>সোনামণির যত্নে<br><em>বিশ্বস্ত সঙ্গী</em></h1>
+        <p>খাওয়ানো, গোসল, খেলনা ও প্রতিদিনের প্রয়োজনীয় বেবি প্রোডাক্ট—সব এক জায়গায়।</p>
+        <a class="primary-btn" href="#shop">প্রোডাক্ট দেখুন <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Baby shop illustration">
+        <div class="sun"></div><div class="blob"></div><div class="toy">🧸</div>
+        <div class="blocks"><i>M</i><i>B</i><i>♡</i></div>
+        <span class="floating f1">Made with love</span><span class="floating f2">For little stars ✦</span>
+      </div>
+    </section>
+    <section class="benefits">
+      <div><span>♡</span><b>বাছাই করা পণ্য</b><small>সোনামণির জন্য প্রয়োজনীয়</small></div>
+      <div><span>৳</span><b>সহজ অর্ডার</b><small>WhatsApp-এ অর্ডার করুন</small></div>
+      <div><span>↗</span><b>সারা বাংলাদেশে</b><small>কুরিয়ারে ডেলিভারি</small></div>
+    </section>
+    <section class="shop-section" id="shop">
+      <div class="section-head"><div><span class="eyebrow">OUR COLLECTION</span><h2>প্রোডাক্ট কালেকশন</h2><p>পছন্দের ক্যাটাগরি বেছে নিন</p></div><div class="search-wrap"><input id="search" type="search" placeholder="পণ্য খুঁজুন..."></div></div>
+      <nav class="categories" id="categories"></nav>
+      <div class="product-grid" id="products"></div>
+      <div class="empty" id="emptyState">এই ক্যাটাগরিতে এখনো পণ্য যোগ করা হয়নি। শিগগিরই নতুন পণ্য আসছে।</div>
+    </section>
+    <section class="delivery">
+      <div><span class="eyebrow">DELIVERY INFORMATION</span><h2>ঘরে বসেই অর্ডার করুন</h2><p>পণ্য নির্বাচন করে কার্টে যোগ করুন। এরপর WhatsApp-এ অর্ডারের বিস্তারিত পাঠিয়ে দিন।</p></div>
+      <div class="delivery-rates"><div><small>ঢাকার ভিতরে</small><b>৳৬৫</b></div><div><small>ঢাকার বাইরে</small><b>৳১১৫</b></div><div class="free"><small>৳১,৫০০+ অর্ডার</small><b>ফ্রি ডেলিভারি</b></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brandmark">M</span><span><b>Mohammad Baby Shop</b><small>Your Baby's Little World</small></span></a><p>সোনামণির হাসিই আমাদের আনন্দ।</p><a href="https://wa.me/8801825185299" target="_blank" rel="noreferrer">WhatsApp: 01825-185299</a><small>© <span id="year"></span> Mohammad Baby Shop. All rights reserved.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><h3>তোমার কার্ট</h3><button id="cartClose" aria-label="Close">✕</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="checkout">
+      <label>ডেলিভারি এলাকা<select id="deliveryArea"><option value="65">ঢাকার ভিতরে — ৳৬৫</option><option value="115">ঢাকার বাইরে — ৳১১৫</option></select></label>
+      <div class="total-line"><span>পণ্যের মূল্য</span><b id="subtotal">৳০</b></div>
+      <div class="total-line"><span>ডেলিভারি চার্জ</span><b id="deliveryFee">৳০</b></div>
+      <div class="total-line grand"><span>সর্বমোট</span><b id="grandTotal">৳০</b></div>
+      <button class="primary-btn order-btn" id="orderNow">WhatsApp-এ অর্ডার করুন ↗</button>
+      <small>৳১,৫০০ বা তার বেশি পণ্যমূল্যে ডেলিভারি ফ্রি।</small>
+    </div>
+  </aside>
+  <script src="products.js"></script><script src="app.js"></script>
+</body>
+</html>
